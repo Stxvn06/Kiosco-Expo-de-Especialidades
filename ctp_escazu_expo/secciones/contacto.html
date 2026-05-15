@@ -1,0 +1,157 @@
+<section
+  class="screen screen-dark"
+  id="contacto"
+  aria-labelledby="titulo-contacto"
+>
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-badge mb-3">Contacto e información</span>
+      <h2 id="titulo-contacto" class="section-title display-5">
+        Comunicate con el CTP Escazú
+      </h2>
+      <p class="section-subtitle mx-auto">
+        Información útil para admisión, especialidades, orientación y consultas
+        generales.
+      </p>
+      <div>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4237.435532261236!2d-84.14263022464161!3d9.90269339019777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa0fcf91652c121%3A0xe1fdf1fbe5ab30ee!2sCTP%20Escaz%C3%BA!5e1!3m2!1ses-419!2scr!4v1778510406788!5m2!1ses-419!2scr" 
+            width="550" 
+            height="350" 
+            style="border:0;" 
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <article class="contact-card p-4 h-100">
+          <h3 class="h4 fw-bold">Ubicación</h3>
+          <p class="mb-0">
+            50 m al oeste del Super Agüimar, San Antonio, Escazú.
+          </p>
+        </article>
+      </div>
+      <div class="col-lg-4">
+        <article class="contact-card p-4 h-100">
+          <h3 class="h4 fw-bold">Horario</h3>
+          <p class="mb-0">Lunes a viernes, de 7:00 a.m. a 4:20 p.m.</p>
+        </article>
+      </div>
+      <div class="col-lg-4">
+        <article class="contact-card p-4 h-100">
+          <h3 class="h4 fw-bold">Canales</h3>
+          <p class="mb-1">
+            Correo:
+            <a href="mailto:ctp.escazu@mep.go.cr">ctp.escazu@mep.go.cr</a>
+          </p>
+          <p class="mb-0">
+            Teléfono: <a href="tel:+50622897944">+506 2289 7944</a>
+          </p>
+        </article>
+      </div>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-lg-6">
+        <div class="faq-card p-4 h-100">
+          <h3 class="h4 fw-bold mb-3">Preguntas frecuentes</h3>
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq1"
+                  aria-expanded="true"
+                  aria-controls="faq1"
+                >
+                  ¿Qué hace este kiosco digital?
+                </button>
+              </h4>
+              <div
+                id="faq1"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body">
+                  Permite explorar especialidades, proyectos, habilidades y
+                  realizar un test vocacional.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq2"
+                  aria-expanded="false"
+                  aria-controls="faq2"
+                >
+                  ¿El test decide mi especialidad?
+                </button>
+              </h4>
+              <div
+                id="faq2"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body">
+                  No. Es una guía inicial. La decisión debe tomar en cuenta tus
+                  intereses, orientación y requisitos del colegio.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <form id="contactForm" class="faq-card p-4 h-100" novalidate>
+          <h3 class="h4 fw-bold mb-3">Formulario de consulta</h3>
+          <div class="mb-3">
+            <label for="name" class="form-label fw-bold">Nombre</label
+            ><input
+              id="name"
+              name="name"
+              class="form-control app-input"
+              required
+              minlength="3"
+              autocomplete="name"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-bold">Correo</label
+            ><input
+              id="email"
+              name="email"
+              class="form-control app-input"
+              type="email"
+              required
+              autocomplete="email"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label fw-bold">Mensaje</label
+            ><textarea
+              id="message"
+              name="message"
+              class="form-control app-input"
+              rows="3"
+              required
+              minlength="10"
+            ></textarea>
+          </div>
+          <button class="btn btn-dark" type="submit">Validar consulta</button>
+          <p
+            id="formStatus"
+            class="mt-3 mb-0"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

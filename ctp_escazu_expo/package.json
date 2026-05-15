@@ -1,0 +1,17 @@
+{
+  "name": "kiosco-expo-ctp-escazu",
+  "version": "1.0.0",
+  "description": "Kiosco Digital Interactivo para Expo de Especialidades del CTP Escazú",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "test": "echo \"No hay pruebas automatizadas configuradas\""
+  },
+  "keywords": ["ctp-escazu", "expo", "especialidades", "bootstrap", "accesibilidad", "javascript"],
+  "author": "Equipo de desarrollo",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

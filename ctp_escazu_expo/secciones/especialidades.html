@@ -1,0 +1,30 @@
+<section class="screen screen-alt" id="especialidades" aria-labelledby="titulo-especialidades">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-badge dark mb-3">Especialidades técnicas</span>
+      <h2 id="titulo-especialidades" class="section-title display-5">Explorá las opciones del CTP Escazú</h2>
+      <p class="section-subtitle mx-auto">Usá el buscador o el filtro para comparar áreas según tus intereses:
+        tecnología, diseño, administración, números, idiomas, logística y seguridad.</p>
+    </div>
+    <div class="glass-card p-3 p-md-4 mb-4" aria-label="Herramientas para filtrar especialidades">
+      <div class="row g-3 align-items-end">
+        <div class="col-lg-7">
+          <label for="searchSpecialty" class="form-label fw-bold">Buscar especialidad</label>
+          <input id="searchSpecialty" type="search" class="form-control form-control-lg app-input"
+            placeholder="Ejemplo: web, diseño, contabilidad..." autocomplete="off">
+        </div>
+        <div class="col-lg-5">
+          <label for="filterSpecialty" class="form-label fw-bold">Filtrar por área</label>
+          <select id="filterSpecialty" class="form-select form-select-lg app-input">
+            <option value="todas">Todas</option>
+            <option value="Tecnología">Tecnología</option>
+            <option value="Admin">Administración</option>
+            <option value="Finanzas">Finanzas</option>
+            <option value="Seguridad">Seguridad</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div id="specialtiesGrid" class="row g-4 row-cols-1 row-cols-md-2 row-cols-xl-3" aria-live="polite"></div>
+  </div>
+</section>
